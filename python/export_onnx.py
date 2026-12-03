@@ -211,7 +211,7 @@ def inspect_and_check_onnx_model(onnx_path: Path) -> None:
     print(f"Opset Version:      {', '.join(opset_versions)}")
     print(f"Graph Input(s):     {', '.join(inputs_info)}")
     print(f"Graph Output(s):    {', '.join(outputs_info)}")
-    print(f"onnx.checker:       PASSED (Valid ONNX graph)")
+    print("onnx.checker:       PASSED (Valid ONNX graph)")
     print("=" * 60)
 
 

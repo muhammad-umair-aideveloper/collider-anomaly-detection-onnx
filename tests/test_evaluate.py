@@ -4,7 +4,6 @@ import sys
 from pathlib import Path
 
 import numpy as np
-import pytest
 
 # Ensure repo root is in python path
 REPO_ROOT = Path(__file__).resolve().parent.parent

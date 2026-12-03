@@ -18,7 +18,6 @@ Protocol:
 import argparse
 import datetime
 import json
-import os
 import platform
 import subprocess
 import sys
@@ -475,7 +474,7 @@ def format_markdown_report(
         f"| **ONNX Runtime (C++)** | {c_version} (MSVC {c_compiler}, Build: {c_build}) |",
         f"| **Benchmark Timestamp** | {timestamp} |",
         f"| **Benchmark Repetitions** | {reps} interleaved runs ({warmup} warmup + {runs:,} timed runs each) |",
-        f"| **Timing Isolation** | Memory-resident pre-allocated inputs; pure inference call timed |",
+        "| **Timing Isolation** | Memory-resident pre-allocated inputs; pure inference call timed |",
         "",
         "## Headline Results (Median Across 3 Repetitions)",
         "",
