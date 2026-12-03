@@ -1,0 +1,12 @@
+{
+  "entries": [
+    {"value": "28", "justification": "Number of input features in the UCI HIGGS dataset (21 low-level + 7 high-level)"},
+    {"value": "21", "justification": "Number of low-level kinematic features in UCI HIGGS"},
+    {"value": "7", "justification": "Number of high-level physics features in UCI HIGGS"},
+    {"value": "0", "justification": "Standard index/label for background class or seed"},
+    {"value": "1", "justification": "Standard index/label for signal class or single item"},
+    {"value": "10000", "justification": "Number of bootstrap resamples for 95% confidence intervals"},
+    {"value": "95", "justification": "Confidence interval percentage (95%)"},
+    {"value": "42", "justification": "Default random seed"}
+  ]
+}
