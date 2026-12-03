@@ -1,23 +1,80 @@
 {
   "entries": [
-    {"value": "28", "justification": "Number of input features in the UCI HIGGS dataset (21 low-level + 7 high-level)"},
-    {"value": "21", "justification": "Number of low-level kinematic features in UCI HIGGS"},
-    {"value": "7", "justification": "Number of high-level physics features in UCI HIGGS"},
-    {"value": "0", "justification": "Standard index/label for background class or seed"},
-    {"value": "1", "justification": "Standard index/label for signal class or single item"},
-    {"value": "10000", "justification": "Number of bootstrap resamples for 95% confidence intervals"},
-    {"value": "95", "justification": "Confidence interval percentage (95%)"},
-    {"value": "42", "justification": "Default random seed"},
-    {"value": "17", "justification": "ONNX opset version 17"},
-    {"value": "2.15", "justification": "PyTorch version 2.15"},
-    {"value": "4308", "justification": "Nature Communications 5, 4308 (2014) dataset citation article number"},
-    {"value": "98", "justification": "Thousands part of 98,050 / 98,049 / 98,024 HIGGS sample row counts"},
-    {"value": "024", "justification": "Remainder part of 98,024 unique events after duplicate removal"},
-    {"value": "46", "justification": "Thousands part of 46,223 background events in cleaned HIGGS sample"},
-    {"value": "223", "justification": "Remainder part of 46,223 background events in cleaned HIGGS sample"},
-    {"value": "51", "justification": "Thousands part of 51,826 signal events in cleaned HIGGS sample"},
-    {"value": "826", "justification": "Remainder part of 51,826 signal events in cleaned HIGGS sample"},
-    {"value": "25", "justification": "Number of exact duplicate rows removed during data cleaning"},
-    {"value": "0.10", "justification": "Pre-declared H2 AUC margin threshold (> 0.10)"}
+    {
+      "value": "28",
+      "justification": "Number of input features in the UCI HIGGS dataset (21 low-level + 7 high-level)"
+    },
+    {
+      "value": "21",
+      "justification": "Number of low-level kinematic features in UCI HIGGS"
+    },
+    {
+      "value": "7",
+      "justification": "Number of high-level physics features in UCI HIGGS"
+    },
+    {
+      "value": "0",
+      "justification": "Standard index/label for background class or seed"
+    },
+    {
+      "value": "1",
+      "justification": "Standard index/label for signal class or single item"
+    },
+    {
+      "value": "10000",
+      "justification": "Number of bootstrap resamples for 95% confidence intervals"
+    },
+    {
+      "value": "95",
+      "justification": "Confidence interval percentage (95%)"
+    },
+    {
+      "value": "42",
+      "justification": "Default random seed"
+    },
+    {
+      "value": "17",
+      "justification": "ONNX opset version 17"
+    },
+    {
+      "value": "2.15",
+      "justification": "PyTorch version 2.15"
+    },
+    {
+      "value": "4308",
+      "justification": "Nature Communications 5, 4308 (2014) dataset citation article number"
+    },
+    {
+      "value": "98",
+      "justification": "Thousands part of 98,050 / 98,049 / 98,024 HIGGS sample row counts"
+    },
+    {
+      "value": "024",
+      "justification": "Remainder part of 98,024 unique events after duplicate removal"
+    },
+    {
+      "value": "46",
+      "justification": "Thousands part of 46,223 background events in cleaned HIGGS sample"
+    },
+    {
+      "value": "223",
+      "justification": "Remainder part of 46,223 background events in cleaned HIGGS sample"
+    },
+    {
+      "value": "51",
+      "justification": "Thousands part of 51,826 signal events in cleaned HIGGS sample"
+    },
+    {
+      "value": "826",
+      "justification": "Remainder part of 51,826 signal events in cleaned HIGGS sample"
+    },
+    {
+      "value": "25",
+      "justification": "Number of exact duplicate rows removed during data cleaning"
+    },
+    {
+      "value": "0.10",
+      "justification": "Pre-declared H2 AUC margin threshold (> 0.10)"
+    }
   ]
 }
