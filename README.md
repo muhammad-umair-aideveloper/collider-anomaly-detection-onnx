@@ -63,6 +63,15 @@ flowchart LR
 
 At the chosen operating threshold, TPR ($0.0452$) is slightly lower than FPR ($0.0472$), indicating no signal enrichment over random selection at this operating point.
 
+## Planned comparison
+
+A post-hoc reference study is planned in [EXPERIMENTS.md](EXPERIMENTS.md) (no results yet):
+- **C1 (Classical unsupervised)**: PCA reconstruction error (4 components on 7 high-level features; 8 components on 28 standardized features), Isolation Forest (200 trees), and Mahalanobis distance (7 and 28 features) fitted on training background only.
+- **C2 (Supervised reference)**: `HistGradientBoostingClassifier` trained on a disjoint 5,000 + 5,000 pool split.
+- **C3 (Seed variation)**: Selected autoencoder retrained across seeds 0 to 4 with validation-only thresholds.
+- **Metrics & Hypotheses**: ROC AUC with 95% bootstrap CI (10,000 resamples) and TPR at 1%, 5%, and 10% FPR; testing H1 (classical baseline >= autoencoder AUC), H2 (supervised > best unsupervised by > 0.10), and H3 (seed AUC std < 0.01).
+- **Data protocol**: See [docs/data_protocol.md](docs/data_protocol.md) for split hashes and the test-split audit trail.
+
 ![ROC Curve](results/roc_curve.png)
 ![Error Histograms](results/error_histogram.png)
 ![Loss Curve](results/loss_curve.png)

@@ -17,6 +17,7 @@
     {"value": "223", "justification": "Remainder part of 46,223 background events in cleaned HIGGS sample"},
     {"value": "51", "justification": "Thousands part of 51,826 signal events in cleaned HIGGS sample"},
     {"value": "826", "justification": "Remainder part of 51,826 signal events in cleaned HIGGS sample"},
-    {"value": "25", "justification": "Number of exact duplicate rows removed during data cleaning"}
+    {"value": "25", "justification": "Number of exact duplicate rows removed during data cleaning"},
+    {"value": "0.10", "justification": "Pre-declared H2 AUC margin threshold (> 0.10)"}
   ]
 }
